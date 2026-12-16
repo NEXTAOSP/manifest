@@ -1,17 +1,45 @@
-<p align="center">
-  <img src="https://i.imgur.com/32ihEhr.png"/>
-</p>
+# NEXTAOSP
 
-### Sync ###
+### Initialize (Slim / Shallow + Partial Clone)
+
+We recommend using the `NEXTAOSP/git-repo` fork so that retrying an incomplete shallow fetch does not fall back to fetching full git history.
+
 ```bash
-        repo init -u https://github.com/VoltageOS/manifest.git -b 17 --git-lfs
-        repo sync
+repo init \
+    --repo-url=https://github.com/NEXTAOSP/git-repo.git \
+    --repo-branch=main \
+    --no-repo-verify \
+    -u https://github.com/NEXTAOSP/manifest.git \
+    -b 17 \
+    --depth=1 \
+    --partial-clone \
+    --clone-filter=blob:none \
+    --git-lfs
 ```
 
-### Build ###
+If you need full git history locally (larger disk usage), omit `--depth=1`:
+
 ```bash
-	. build/envsetup.sh
-        brunch device
+repo init \
+    --repo-url=https://github.com/NEXTAOSP/git-repo.git \
+    --repo-branch=main \
+    --no-repo-verify \
+    -u https://github.com/NEXTAOSP/manifest.git \
+    -b 17 \
+    --partial-clone \
+    --clone-filter=blob:none \
+    --git-lfs
 ```
 
-[![TG chat](https://img.shields.io/badge/Support-Telegram-%23e52c5f.svg?style=for-the-badge&logo=telegram&&labelColor=121217)](https://t.me/voltageos)
+### Sync
+
+```bash
+repo sync -c -j$(nproc --all) --force-sync --force-checkout --no-clone-bundle --no-tags --optimized-fetch --prune
+```
+
+### Build
+
+```bash
+. build/envsetup.sh
+brunch <device>
+```

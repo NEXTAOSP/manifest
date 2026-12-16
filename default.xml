@@ -2,19 +2,23 @@
 <manifest>
   <remote  name="vos"
            revision="refs/heads/17"
-           fetch="https://github.com/VoltageOS"
+           fetch="https://github.com/NEXTAOSP"
            sync-c="true"
+           sync-tags="false"
            sync-j="4" />
   <remote  name="gitlab"
            revision="refs/heads/17"
            fetch="https://gitlab.com/voltageos"
            sync-c="true"
+           sync-tags="false"
            sync-j="4" />
   <remote  name="aosp"
            fetch="https://android.googlesource.com"
            review="https://android-review.googlesource.com/" />
   <default revision="refs/tags/android-17.0.0_r1"
            remote="aosp"
+           sync-c="true"
+           sync-tags="false"
            sync-j="4" />
   <superproject name="platform/superproject" remote="aosp" revision="android-17.0.0_r1"/>
   <contactinfo bugurl="go/repo-bug" />
