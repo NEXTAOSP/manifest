@@ -129,6 +129,7 @@
   <project path="packages/apps/EmergencyInfo" name="packages_apps_EmergencyInfo" remote="vos" revision="17" />
   <project path="packages/apps/Etar" name="packages_apps_Etar" remote="vos" revision="17" />
   <project path="packages/apps/ExactCalculator" name="packages_apps_ExactCalculator" remote="vos" revision="17" />
+  <project path="packages/apps/FeatherBrowser" name="packages_apps_FeatherBrowser" remote="vos" revision="17" />
   <project path="packages/apps/FMRadio" name="packages_apps_FMRadio" remote="vos" revision="17" />
   <project path="packages/apps/GameSpace" name="packages_apps_GameSpace" remote="vos" revision="17" />
   <project path="packages/apps/Glimpse" name="packages_apps_Glimpse" remote="vos" revision="17" />
