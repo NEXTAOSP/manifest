@@ -227,6 +227,8 @@
 
   <!-- Vendor -->
   <project path="vendor/apn" name="vendor_apn" remote="vos" revision="17" />
+  <project path="vendor/auroraos/prism-engine" name="platform_vendor_auroraos_prism-engine" remote="vos" revision="aurora-17.0" />
+  <project path="vendor/auroraos/prism-studio" name="platform_vendor_auroraos_prism-studio" remote="vos" revision="aurora-17.0" />
   <project path="vendor/lineage_compat" name="vendor_lineage_compat" remote="vos" revision="17" />
   <project path="vendor/ota" name="android_vendor_voltageota" remote="vos" revision="17" />
   <project path="vendor/support" name="vendor_support" remote="vos" revision="17" />
