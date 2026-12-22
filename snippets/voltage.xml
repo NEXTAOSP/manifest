@@ -130,6 +130,7 @@
   <project path="packages/apps/Etar" name="packages_apps_Etar" remote="vos" revision="17" />
   <project path="packages/apps/ExactCalculator" name="packages_apps_ExactCalculator" remote="vos" revision="17" />
   <project path="packages/apps/FeatherBrowser" name="packages_apps_FeatherBrowser" remote="vos" revision="17" />
+  <project path="packages/apps/AxSandbox" name="packages_apps_AxSandbox" remote="vos" revision="17" />
   <project path="packages/apps/FMRadio" name="packages_apps_FMRadio" remote="vos" revision="17" />
   <project path="packages/apps/GameSpace" name="packages_apps_GameSpace" remote="vos" revision="17" />
   <project path="packages/apps/Glimpse" name="packages_apps_Glimpse" remote="vos" revision="17" />
@@ -230,6 +231,7 @@
   <project path="vendor/apn" name="vendor_apn" remote="vos" revision="17" />
   <project path="vendor/auroraos/prism-engine" name="platform_vendor_auroraos_prism-engine" remote="vos" revision="aurora-17.0" />
   <project path="vendor/auroraos/prism-studio" name="platform_vendor_auroraos_prism-studio" remote="vos" revision="aurora-17.0" />
+  <project path="vendor/axion/sandbox" name="vendor_axion_sandbox" remote="vos" revision="17" />
   <project path="vendor/lineage_compat" name="vendor_lineage_compat" remote="vos" revision="17" />
   <project path="vendor/ota" name="android_vendor_voltageota" remote="vos" revision="17" />
   <project path="vendor/support" name="vendor_support" remote="vos" revision="17" />
